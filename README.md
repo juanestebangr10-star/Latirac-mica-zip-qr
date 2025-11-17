@@ -1,0 +1,1 @@
+# Latirac-mica-zip-qr
